@@ -1,0 +1,1 @@
+&copy; Nordico Team - Nordico Wiki
